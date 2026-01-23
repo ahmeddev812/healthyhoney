@@ -1,5 +1,5 @@
 import React from 'react';
-import '../../styles/variables.css';
+import '../Styles/variables.css';
 import './Button.css';
 
 const Button = ({ children, variant = 'primary', size = 'medium', onClick, type = 'button', ...props }) => {

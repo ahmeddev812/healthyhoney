@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import '../../styles/variables.css';
+import '../Styles/variables.css';
 import './Navbar.css';
 
 const Navbar = () => {

@@ -1,13 +1,13 @@
 import React, { useState, useEffect } from 'react';
-import Navbar from './components/Shared/Navbar.jsx';
-import Footer from './components/Shared/Footer.jsx';
-import Hero from './sections/Hero';
-import About from './sections/About';
-import Products from './sections/Products';
-import Benefits from './sections/Benefits';
-import Testimonials from './sections/Testimonials';
-import Contact from './sections/Contact';
-import './styles/variables.css';
+import Navbar from './Components/Shared/Navbar.jsx';
+import Footer from './Components/Shared/Footer.jsx';
+import Hero from './Sections/Hero';
+import About from './Sections/About';
+import Products from './Sections/Products';
+import Benefits from './Sections/Benefits';
+import Testimonials from './Sections/Testimonials';
+import Contact from './Sections/Contact';
+import './Styles/variables.css';
 import './App.css';
 
 function App() {

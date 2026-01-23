@@ -1,6 +1,6 @@
 import React from 'react';
-import '../styles/variables.css';
-import '../styles/sections.css';
+import '../Styles/variables.css';
+import '../Styles/sections.css';
 
 const About = () => {
   return (

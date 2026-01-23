@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
-import Button from '../components/Shared/Button';
-import '../styles/variables.css';
-import '../styles/sections.css';
+import Button from '../Components/Shared/Button';
+import '../Styles/variables.css';
+import '../Styles/sections.css';
 
 const Contact = () => {
   const [formData, setFormData] = useState({

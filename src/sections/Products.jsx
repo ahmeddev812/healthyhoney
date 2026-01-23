@@ -1,7 +1,7 @@
 import React from 'react';
-import ProductCard from '../components/Widgets/ProductCard.jsx';
-import '../styles/variables.css';
-import '../styles/sections.css';
+import ProductCard from '../Components/Widgets/ProductCard.jsx';
+import '../Styles/variables.css';
+import '../Styles/sections.css';
 
 // IMPORT YOUR IMAGES HERE
 import honeyWildflower from '../assets/images/honey-wildflower.png';

@@ -1,7 +1,7 @@
 import React from 'react';
-import TestimonialCard from '../components/Widgets/TestimonialCard.jsx';
-import '../styles/variables.css';
-import '../styles/sections.css';
+import TestimonialCard from '../Components/Widgets/TestimonialCard.jsx';
+import '../Styles/variables.css';
+import '../Styles/sections.css';
 
 const Testimonials = () => {
   const testimonials = [

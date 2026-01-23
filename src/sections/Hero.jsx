@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
-import Button from '../components/Shared/Button';
-import '../styles/variables.css';
-import '../styles/hero.css';
+import Button from '../Components/Shared/Button';
+import '../Styles/variables.css';
+import '../Styles/hero.css';
 
 const Hero = () => {
   const [isScrolled, setIsScrolled] = useState(false);
