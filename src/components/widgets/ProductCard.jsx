@@ -1,5 +1,5 @@
 import React from 'react';
-import '../Styles/variables.css';
+import '../../Styles/variables.css';
 import Card from '../Shared/Card';
 import Button from '../Shared/Button';
 import './ProductCard.css';

@@ -1,5 +1,5 @@
 import React from 'react';
-import '../Styles/variables.css';
+import '../../Styles/variables.css';
 import './Card.css';
 
 const Card = ({ children, className = '', hover = true, ...props }) => {
