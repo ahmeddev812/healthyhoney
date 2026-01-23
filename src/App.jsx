@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
-import Navbar from './components/Navbar';
-import Footer from './components/Shared/Footer';
+import Navbar from './components/Shared/Navbar.jsx';
+import Footer from './components/Shared/Footer.jsx';
 import Hero from './sections/Hero';
 import About from './sections/About';
 import Products from './sections/Products';
