@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import Navbar from './components/Shared/Navbar';
+import Navbar from './components/Navbar';
 import Footer from './components/Shared/Footer';
 import Hero from './sections/Hero';
 import About from './sections/About';
