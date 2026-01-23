@@ -27,8 +27,9 @@ function App() {
 
   return (
     <div className="App">
-      <Navbar />
+      
       <main>
+        <Navbar />
         <Hero />
         <About />
         <Products />
