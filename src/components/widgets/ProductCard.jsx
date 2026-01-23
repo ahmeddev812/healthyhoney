@@ -1,8 +1,9 @@
 import React from 'react';
 import '../../styles/variables.css';
-import Card from '../shared/Card';
-import Button from '../shared/Button';
+import Card from '../Shared/Card';
+import Button from '../Shared/Button';
 import './ProductCard.css';
+
 
 const ProductCard = ({ product }) => {
   return (

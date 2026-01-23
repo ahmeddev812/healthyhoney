@@ -1,5 +1,5 @@
 import React from 'react';
-import TestimonialCard from '../components/Widgets/TestimonialCard';
+import TestimonialCard from '../components/Widgets/TestimonialCard.jsx';
 import '../styles/variables.css';
 import '../styles/sections.css';
 
