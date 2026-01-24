@@ -29,7 +29,7 @@ function App() {
     <div className="App">
       <Navbar />
       <main>
-        
+
         <Hero />
         <About />
         <Products />
@@ -38,9 +38,9 @@ function App() {
         <Contact />
       </main>
       <Footer />
-      
-      <button 
-        className={`scroll-to-top ${showScrollTop ? 'visible' : ''}`}
+
+      <button
+        className={`back-to-top ${showScrollTop ? 'visible' : ''}`}  // Changed from scroll-to-top to back-to-top
         onClick={scrollToTop}
         aria-label="Scroll to top"
       >
